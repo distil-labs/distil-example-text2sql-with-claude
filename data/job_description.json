@@ -1,0 +1,5 @@
+{
+  "task_description": "Given a SQL database schema and a natural language question, generate the correct SQL query that answers the question. Return only the SQL query without any explanations, comments, or additional text. Use uppercase SQL keywords (SELECT, FROM, WHERE, etc.) and SQLite-compatible syntax.",
+  "input_description": "A SQL database schema (one or more CREATE TABLE statements in DDL format) followed by a natural language question about the data.",
+  "llm_as_a_judge_instructions": "Compare the predicted SQL query to the reference query. Output 'good' if the queries are semantically equivalent (would return the same results when executed), otherwise output 'bad'. Consider that different but logically equivalent SQL formulations should be marked as 'good'."
+}

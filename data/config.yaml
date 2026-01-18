@@ -1,0 +1,4 @@
+base:
+  task: question-answering
+  student_model_name: Qwen3-0.6B
+  teacher_model_name: deepseek.v3.1
